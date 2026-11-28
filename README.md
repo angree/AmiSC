@@ -163,6 +163,8 @@ card and unit abilities, minimap, production queues, the full range of game
 speeds, victory and defeat, sound effects, unit voices and music. Data from
 either release of the original.
 
+**New in v0.9.0:** multiplayer over a local network - Multiplayer > Local Area Network (UDP): create or join a game (from the list or by address), lobby with races and chat, up to 8 players plus computer players. As in the original, every machine runs the whole game and only the orders travel, with a check every turn that all machines agree. It plays only with this program (same version, same map and game data everywhere), not with the PC game, and needs a TCP/IP stack (Roadshow, AmiTCP, Miami or MorphOS's own). In a match Return opens a chat line.
+
 **New in v0.8.17:** the campaign's story screens between missions (title card / narration before each briefing, epilogue at the end), as in the original; a single click on a moving unit selects it reliably, also during transmissions; new colour program icons contributed by a player (classic, NewIcons and OS 3.5 layers).
 
 **New in v0.8.16:** control group 0 (Ctrl+0 / 0); alerts flash on the minimap (under attack, research and upgrade complete); Space jumps to the last alert; Shift+F2..F4 stores the view and F2..F4 goes back to it.
@@ -350,7 +352,7 @@ This is where the alpha shows.
   opened when a game begins.
 * **The campaigns are an alpha**: no cinematics, not every mission played to its end. While music plays, speech comes from the right speaker only.
 * **Saved games from earlier versions** cannot be loaded.
-* **No multiplayer.** Computer opponents only, for now.
+* **Multiplayer is local network only**, and only between copies of this program. No Internet lobby; a game across the Internet needs the other machine's address and an open UDP port 6112.
 
 ---
 
